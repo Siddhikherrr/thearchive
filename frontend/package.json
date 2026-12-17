@@ -1,0 +1,1 @@
+{"name":"life-archive","private":true,"type":"module","scripts":{"dev":"vite --port 5173 --strictPort","build":"vite build"},"dependencies":{"react":"18.3.1","react-dom":"18.3.1","react-router-dom":"6.28.0","lucide-react":"0.383.0","leaflet":"1.9.4"},"devDependencies":{"vite":"5.4.11","@vitejs/plugin-react":"4.3.4"}}
