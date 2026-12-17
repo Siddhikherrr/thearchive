@@ -1,6 +1,6 @@
 import {useState,useEffect} from 'react'
 import {createRoot} from 'react-dom/client'
-import {BrowserRouter,Routes,Route,NavLink,useLocation} from 'react-router-dom'
+import {HashRouter,Routes,Route,NavLink,useLocation} from 'react-router-dom'
 import {api,API} from './api'
 import {sections} from './sections'
 import Section from './Section'
@@ -17,7 +17,7 @@ function App(){
       ...p.map(x=>item('person',x,x.name+(x.birthday?' (birthday)':''),x.birthday&&nextDate(x.birthday),x.photo_path)),
       ...d.map(x=>item('date',x,x.title,nextDate(x.event_date))),...v.map(x=>item('vision',x,x.title,null,x.photo_path))]);setError('')}).catch(e=>setError(e.message))
   useEffect(()=>{reload()},[])
-  return <BrowserRouter><Shell all={all} error={error} reload={reload}/></BrowserRouter>
+  return <HashRouter><Shell all={all} error={error} reload={reload}/></HashRouter>
 }
 const groups=[['Every day',[['/','Home'],['/journal','My Journal'],['/checkins','Daily Check-in'],['/calendar','Calendar']]],
 ['Remember',[['/memory','Memories'],['/gallery','My Gallery'],['/people','People Who Matter'],['/letters','Future Letters']]],
